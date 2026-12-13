@@ -1,0 +1,41 @@
+interview_id,age_group,gender,business_type,has_bank_account,uses_mobile_money,monthly_revenue_usd,uncertainty_response,optimism_score,recovery_score,independence_score,final_hope_score
+INT_001,25-34,Female,Textiles,No,Yes,450,Adapt,4,5,5,High
+INT_002,35-44,Male,Agriculture,Yes,Yes,1200,Plan,3,4,2,Medium
+INT_003,18-24,Female,Electronics,No,Yes,300,Seek support,5,4,5,High
+INT_004,45-54,Female,Food,No,No,150,Adapt,4,3,4,Medium
+INT_005,25-34,Male,Construction,Yes,Yes,2500,Plan,4,4,1,Medium
+INT_006,25-34,Female,Textiles,No,Yes,600,Adapt,5,5,5,High
+INT_007,35-44,Female,Food,No,Yes,350,Seek support,3,2,3,Low
+INT_008,18-24,Male,Clothing,No,Yes,400,Plan,4,3,4,Medium
+INT_009,45-54,Female,Agriculture,No,No,100,Adapt,5,4,5,High
+INT_010,25-34,Female,Cosmetics,Yes,Yes,800,Plan,3,4,2,Medium
+INT_011,35-44,Female,Textiles,No,Yes,500,Adapt,4,5,4,High
+INT_012,18-24,Female,Food,No,Yes,250,Seek support,2,3,2,Low
+INT_013,45-54,Male,Agriculture,Yes,Yes,3000,Plan,4,4,2,Medium
+INT_014,25-34,Female,Electronics,No,Yes,700,Adapt,5,4,5,High
+INT_015,35-44,Male,Textiles,No,Yes,950,Plan,3,3,3,Medium
+INT_016,18-24,Female,Clothing,No,No,200,Adapt,4,4,4,Medium
+INT_017,25-34,Female,Food,No,Yes,450,Seek support,3,2,3,Low
+INT_018,45-54,Female,Agriculture,No,Yes,300,Adapt,5,5,5,High
+INT_019,35-44,Male,Cosmetics,Yes,Yes,1500,Plan,4,3,2,Medium
+INT_020,25-34,Female,Textiles,No,Yes,550,Adapt,5,4,5,High
+INT_021,18-24,Male,Electronics,No,Yes,600,Plan,3,4,3,Medium
+INT_022,35-44,Female,Food,No,Yes,400,Seek support,2,2,3,Low
+INT_023,45-54,Female,Clothing,No,No,150,Adapt,4,5,4,High
+INT_024,25-34,Female,Agriculture,Yes,Yes,1100,Plan,4,4,2,Medium
+INT_025,35-44,Female,Cosmetics,No,Yes,750,Adapt,5,5,5,High
+INT_026,18-24,Female,Textiles,No,Yes,350,Seek support,3,3,4,Medium
+INT_027,45-54,Male,Food,No,No,200,Adapt,4,4,4,Medium
+INT_028,25-34,Female,Electronics,No,Yes,850,Plan,3,4,2,Medium
+INT_029,35-44,Female,Clothing,No,Yes,450,Adapt,5,4,5,High
+INT_030,18-24,Female,Agriculture,No,Yes,300,Seek support,2,3,3,Low
+INT_031,25-34,Male,Textiles,Yes,Yes,1800,Plan,4,3,2,Medium
+INT_032,35-44,Female,Cosmetics,No,Yes,650,Adapt,5,5,4,High
+INT_033,45-54,Female,Food,No,No,250,Adapt,4,4,4,Medium
+INT_034,25-34,Female,Clothing,No,Yes,500,Seek support,3,2,3,Low
+INT_035,18-24,Male,Electronics,No,Yes,700,Plan,4,4,3,Medium
+INT_036,35-44,Female,Textiles,No,Yes,550,Adapt,5,5,5,High
+INT_037,45-54,Female,Agriculture,No,Yes,400,Adapt,4,4,4,Medium
+INT_038,25-34,Female,Food,No,Yes,350,Seek support,2,3,3,Low
+INT_039,35-44,Male,Clothing,Yes,Yes,2200,Plan,4,3,2,Medium
+INT_040,18-24,Female,Cosmetics,No,Yes,600,Adapt,5,4,5,High
