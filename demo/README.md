@@ -29,3 +29,10 @@ This demo explores three questions using fictional data:
 
 These results demonstrate the analysis workflow only. They do not
 describe real traders or support conclusions about financial inclusion.
+
+## Tools and Deliverables
+
+- **PostgreSQL and pgAdmin:** Imported and queried the fictional dataset.
+- **Power BI Desktop:** Built an interactive dashboard to visualize it.
+- **GitHub:** Documented and shared the demo files.
+
