@@ -1,2 +1,41 @@
-# informal-traders-hope-score
-Data analysis and insights on East African informal cross-border traders using the Hope Score framework.
+# Hope Score
+
+**Exploring resilience and financial inclusion among informal cross-border traders in Rwanda.**
+
+`Research in progress` · `Financial inclusion` · `Rwanda`
+
+---
+
+## The Challenge
+
+Informal cross-border traders contribute to regional economies, yet some face barriers to financial services because they lack formal credit histories.
+
+Traditional financial assessments may not fully capture the experiences and resilience that traders develop while navigating uncertainty.
+
+## The Project
+
+Hope Score is an early-stage research project exploring whether a survey-based framework could help recognize dimensions of resilience among informal traders.
+
+The project draws on interviews with traders in Rwanda to better understand their experiences and inform the development of the framework.
+
+## Research Focus
+
+- **Financial access:** Understanding the challenges traders face in accessing financial services.
+- **Resilience:** Exploring how traders respond to uncertainty and setbacks.
+- **Inclusive design:** Considering how traders' perspectives can inform financial solutions.
+
+## Approach
+
+The project combines qualitative interviews with survey design. Research findings and updates will be shared here as they become available.
+
+> **Project status:** Hope Score is under development and has not been validated as a credit-scoring tool.
+
+## Privacy
+
+Interview data and identifying information are not published in this repository.
+
+---
+
+**Mona Takahashi**  
+International Business and Trade student  
+African Leadership University, Rwanda
