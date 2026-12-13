@@ -8,3 +8,13 @@ The values and Hope Score categories are illustrative only. They are
 not validated measures of resilience or creditworthiness.
 
 See the main repository README for the actual research project.
+
+## Run the SQL Analysis
+
+1. Create a database in PostgreSQL.
+2. Run [create_table.sql](create_table.sql) in pgAdmin.
+3. Import [synthetic_trader_data.csv](synthetic_trader_data.csv)
+   into the new table. Select CSV format and enable the header option.
+4. Run the queries in [trader_analysis.sql](trader_analysis.sql).
+
+All data and results are fictional and do not represent research findings.
