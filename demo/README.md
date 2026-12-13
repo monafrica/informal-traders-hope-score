@@ -49,11 +49,9 @@ PostgreSQL counts were checked against the Power BI dashboard:
 - Total records: 40
 - No bank account: 32
 - Uses mobile money: 34
-
-These figures are based on fictional data, not research findings.
-
 - Average monthly revenue: $710.00, matching the Excel pivot table.
-
+  
+These figures are based on fictional data, not research findings.
 
 ## Excel Analysis
 
