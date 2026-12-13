@@ -51,3 +51,10 @@ PostgreSQL counts were checked against the Power BI dashboard:
 - Uses mobile money: 34
 
 These figures are based on fictional data, not research findings.
+
+## Excel Analysis
+
+[Download the Excel workbook](trader_analysis_demo.xlsx)
+
+The workbook uses a pivot table to summarize fictional trader counts
+and average monthly revenue by business type.
