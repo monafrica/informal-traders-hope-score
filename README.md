@@ -19,7 +19,8 @@ Hope Score is an early-stage research project exploring whether a survey-based f
 The project draws on interviews with traders in Rwanda to better understand their experiences and inform the development of the framework.
 
 ## Research Progress
-
+- Interviewed [40] informal cross-border traders in Rwanda.
+] informal cross-border traders in Rwanda.
 - Conducting interviews with informal cross-border traders in Rwanda.
 - Developing a survey-based framework informed by traders' experiences.
 - Exploring how resilience could be recognized in financial inclusion.
