@@ -37,3 +37,9 @@ FROM public.synthetic_trader_data
 GROUP BY has_bank_account, uses_mobile_money
 ORDER BY has_bank_account, uses_mobile_money;
 
+-- Validate fictional-data counts against the Power BI dashboard.
+SELECT
+    COUNT(*) AS total,
+    COUNT(*) FILTER (WHERE has_bank_account = 'No') AS no_bank,
+    COUNT(*) FILTER (WHERE uses_mobile_money = 'Yes') AS mobile_money
+FROM public.synthetic_trader_data;
