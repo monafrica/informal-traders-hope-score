@@ -36,3 +36,9 @@ describe real traders or support conclusions about financial inclusion.
 - **Power BI Desktop:** Built an interactive dashboard to visualize it.
 - **GitHub:** Documented and shared the demo files.
 
+## Open the Power BI Dashboard
+
+1. Download [hope_score_demo.pbix](hope_score_demo.pbix).
+2. Open it in Power BI Desktop.
+3. Select chart elements to explore the fictional data interactively.
+
