@@ -71,6 +71,10 @@ The dashboard uses fictional data. Open the downloaded file in Power BI Desktop.
 
 [View the demo and SQL setup guide](demo/README.md)
 
+**Skills demonstrated:** Importing CSV data into PostgreSQL, writing
+aggregation and window-function queries, and building an interactive
+Power BI dashboard.
+
 
 ### Power BI Dashboard
 
