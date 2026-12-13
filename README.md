@@ -45,6 +45,15 @@ Interview data and identifying information are not published in this repository.
 
 [Read the research methodology](methodology.md)
 
+## Analysis Tool
+
+[Response counter](analysis/count_responses.py) is a simple Python script
+for counting responses in a local CSV file. It does not calculate a
+Hope Score.
+
+Research data is not included in this public repository.
+
+
 ---
 
 **Mona Takahashi**  
