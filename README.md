@@ -69,6 +69,8 @@ resilience or creditworthiness.
 
 The dashboard uses fictional data. Open the downloaded file in Power BI Desktop.
 
+[View the demo and SQL setup guide](demo/README.md)
+
 
 ### Power BI Dashboard
 
