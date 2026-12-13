@@ -53,6 +53,7 @@ Hope Score.
 
 Research data is not included in this public repository.
 
+[Read the analysis tool guide](analysis/README.md)
 
 ---
 
