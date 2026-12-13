@@ -70,6 +70,8 @@ resilience or creditworthiness.
 ![Power BI dashboard using fictional trader data](demo/hope_score_dashboard.png)
 
 This dashboard uses fictional data and does not represent research findings.
+[View the PostgreSQL analysis](demo/trader_analysis.sql)
+
 
 
 ---
