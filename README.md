@@ -20,7 +20,6 @@ The project draws on interviews with traders in Rwanda to better understand thei
 
 ## Research Progress
 - Interviewed [40] informal cross-border traders in Rwanda.
-] informal cross-border traders in Rwanda.
 - Conducting interviews with informal cross-border traders in Rwanda.
 - Developing a survey-based framework informed by traders' experiences.
 - Exploring how resilience could be recognized in financial inclusion.
