@@ -75,6 +75,8 @@ The dashboard uses fictional data. Open the downloaded file in Power BI Desktop.
 aggregation and window-function queries, and building an interactive
 Power BI dashboard.
 
+[Download the Excel analysis](demo/trader_analysis_demo.xlsx)
+
 
 ### Power BI Dashboard
 
