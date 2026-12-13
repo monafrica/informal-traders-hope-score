@@ -42,3 +42,12 @@ describe real traders or support conclusions about financial inclusion.
 2. Open it in Power BI Desktop.
 3. Select chart elements to explore the fictional data interactively.
 
+## Validation
+
+PostgreSQL counts were checked against the Power BI dashboard:
+
+- Total records: 40
+- No bank account: 32
+- Uses mobile money: 34
+
+These figures are based on fictional data, not research findings.
