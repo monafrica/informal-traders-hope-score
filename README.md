@@ -34,6 +34,10 @@ The project combines qualitative interviews with survey design. Research finding
 
 Interview data and identifying information are not published in this repository.
 
+## Explore the Research
+
+[Read the research methodology](methodology.md)
+
 ---
 
 **Mona Takahashi**  
