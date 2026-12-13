@@ -19,3 +19,14 @@ SELECT
 FROM synthetic_trader_data
 GROUP BY has_bank_account, uses_mobile_money
 ORDER BY has_bank_account, uses_mobile_money;
+
+-- Fictional demo data, not research findings.
+SELECT
+    has_bank_account,
+    uses_mobile_money,
+    COUNT(*) AS trader_count,
+    ROUND(100.0 * COUNT(*) / SUM(COUNT(*)) OVER (), 1) AS percentage
+FROM public.synthetic_trader_data
+GROUP BY has_bank_account, uses_mobile_money
+ORDER BY has_bank_account, uses_mobile_money;
+
