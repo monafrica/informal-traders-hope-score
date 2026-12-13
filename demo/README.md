@@ -18,3 +18,14 @@ See the main repository README for the actual research project.
 4. Run the queries in [trader_analysis.sql](trader_analysis.sql).
 
 All data and results are fictional and do not represent research findings.
+
+## Analysis Questions
+
+This demo explores three questions using fictional data:
+
+- How many traders are represented in each business category?
+- How do bank account access and mobile money use overlap?
+- How does average monthly revenue vary by business category?
+
+These results demonstrate the analysis workflow only. They do not
+describe real traders or support conclusions about financial inclusion.
