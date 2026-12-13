@@ -65,6 +65,13 @@ findings from the Hope Score research.
 The example Hope Score categories are not validated measures of
 resilience or creditworthiness.
 
+### Power BI Dashboard
+
+![Power BI dashboard using fictional trader data](demo/hope_score_dashboard.png)
+
+This dashboard uses fictional data and does not represent research findings.
+
+
 ---
 
 **Mona Takahashi**  
