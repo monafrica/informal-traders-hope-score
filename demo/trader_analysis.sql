@@ -1,3 +1,10 @@
+-- HOW TO RUN
+-- 1. Create a PostgreSQL table named synthetic_trader_data.
+-- 2. Import demo/synthetic_trader_data.csv into the table.
+-- 3. Run the queries below in pgAdmin.
+--
+-- This dataset is fictional and does not represent research findings.
+
 -- Synthetic data only. These are not research findings.
 -- SQL dialect: PostgreSQL
 -- Assumes the CSV has been imported as synthetic_trader_data.
