@@ -52,6 +52,9 @@ PostgreSQL counts were checked against the Power BI dashboard:
 
 These figures are based on fictional data, not research findings.
 
+- Average monthly revenue: $710.00, matching the Excel pivot table.
+
+
 ## Excel Analysis
 
 [Download the Excel workbook](trader_analysis_demo.xlsx)
