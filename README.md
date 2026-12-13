@@ -55,6 +55,16 @@ Research data is not included in this public repository.
 
 [Read the analysis tool guide](analysis/README.md)
 
+
+## SQL and Power BI Demo
+
+The [demo dataset](demo/) is entirely fictional and is used to practice
+data analysis. It does not contain interview responses or represent
+findings from the Hope Score research.
+
+The example Hope Score categories are not validated measures of
+resilience or creditworthiness.
+
 ---
 
 **Mona Takahashi**  
